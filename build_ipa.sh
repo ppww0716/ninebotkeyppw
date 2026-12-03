@@ -9,7 +9,7 @@ cd "$ROOT"
 APP_NAME="NinebotKey"
 BUNDLE_ID="com.ninebotkey.app"
 MIN_IOS="15.0"
-SRC_DIR="NinebotKey"
+SRC_DIR="."
 BUILD="build"
 APP="$BUILD/Payload/$APP_NAME.app"
 
